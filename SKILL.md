@@ -3,8 +3,9 @@ name: deadpan-one-liner-constructor
 description: Transform mundane observations into compressed, absurdist one-liners using Steven Wright's deadpan comedy techniques.
 license: MIT
 metadata:
-  version: 1.0.1
+  version: 1.0.3780
   author: sethmblack
+repository: https://github.com/sethmblack/paks-skills
 keywords:
 - absurdist
 - comedy
